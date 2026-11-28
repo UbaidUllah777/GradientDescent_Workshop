@@ -6,9 +6,12 @@ This workshop connects the gradient descent update rule to single-neuron regress
 
 ## Team members
 
-- [TEAM MEMBER NAME]
-- [TEAM MEMBER NAME]
-- [TEAM MEMBER NAME]
+| Team member |
+| --- |
+| Ubaid Ullah |
+| Ved Vishal Patel |
+| Koushik Balne |
+| Sukhchain Singh |
 
 ## Repository contents
 
