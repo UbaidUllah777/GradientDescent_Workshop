@@ -1,0 +1,23 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE settings
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+# Local workshop instructions and execution helpers
+CODEX_WORKSHOP_INSTRUCTIONS.md
+.workshop_*.py
+.workshop_*.ipynb
+.workshop_jupyter/
